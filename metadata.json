@@ -1,0 +1,6 @@
+{
+  "name": "Bekwai Best Food",
+  "description": "Order fresh Check-Check fried rice, spicy chicken combos, sides, and chilled sobolo in Ashanti Bekwai with live order tracking, guest or account checkout, and a kitchen admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
